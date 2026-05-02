@@ -1,0 +1,23 @@
+from collections import deque
+
+queue = deque()
+
+# Insert elements
+queue.append(10)
+queue.append(20)
+queue.append(30)
+
+print("Queue:", list(queue))
+
+key = int(input("Enter element to search: "))
+
+found = False
+for i in queue:
+    if i == key:
+        found = True
+        break
+
+if found:
+    print("Element found")
+else:
+    print("Element not found")
